@@ -15,7 +15,7 @@ target.
 
 **Date:** 2026-05-18
 **Upstream baseline:** v0.16.3 + vocsap.1
-**VOCSAP HEAD before patch:** e2135dd ("fix(auth): accept fosite-style scp...")
+**VOCSAP HEAD before patch:** b1c41f3 ("fix(auth): accept fosite-style scp...")
 **Files touched:** `internal/metadata/metadata.go`,
 `internal/metadata/metadata_test.go`
 **Upstream PR status:** not submitted.
@@ -37,7 +37,7 @@ Test updated to assert the new header value.
 
 **Date:** 2026-05-18
 **Upstream baseline:** v0.16.3 (commit upstream c-premus/mcp-gate)
-**VOCSAP HEAD before patch:** da8c21a ("ci: drop VOCSAP GHCR workflow")
+**VOCSAP HEAD before patch:** 02da4c2 ("ci: drop VOCSAP GHCR workflow")
 **Files touched:** `internal/auth/auth.go`, `internal/auth/auth_test.go`
 **Upstream PR status:** not submitted (decision: validate in prod first; if
 the issue affects others we will upstream later).
